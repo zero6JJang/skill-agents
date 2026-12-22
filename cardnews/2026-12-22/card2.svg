@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+<rect width="1080" height="1080" fill="#0F1B2D"/>
+<rect x="80" y="90" width="150" height="52" rx="26" fill="#3B82F6"/>
+<text x="155" y="126" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">반도체</text>
+<text x="1000" y="126" font-size="28" fill="#8FA3BF" text-anchor="end">2 / 5</text>
+<text x="80" y="260" font-size="60" font-weight="700" fill="#fff"><tspan x="80" dy="0">삼성전자, 미국 모덱서스 솔루션즈</tspan><tspan x="80" dy="78">인수 계약 승인</tspan></text>
+<rect x="80" y="440" width="120" height="6" fill="#3B82F6"/>
+<text x="80" y="510" font-size="28" fill="#8FA3BF">2026.12.14 · 한국경제</text>
+<text x="110" y="560" font-size="34" fill="#E6EDF7">• 데이터센터 냉각설비 업체 지분 100%를 약</text><text x="110" y="610" font-size="34" fill="#E6EDF7">  19조 원에 인수합니다.</text><text x="110" y="684" font-size="34" fill="#E6EDF7">• AI 데이터센터의 냉각 설비까지 사업 영역을</text><text x="110" y="734" font-size="34" fill="#E6EDF7">  넓히는 행보로 보입니다.</text>
+<text x="80" y="1020" font-size="24" fill="#5F7391">오늘의 IT 뉴스 카드뉴스 · 2026-12-22</text>
+</svg>
